@@ -1,0 +1,34 @@
+{
+  "name": "apx-watchdog",
+  "version": "0.2.0",
+  "description": "Approval Watchdog for DeepSeek Harness (DSH) - a race-immune, cross-session overlay panel for pending approvals and user questions. Dynamic Cordis plugin implementing fixes A+B+C.",
+  "license": "WTFPL",
+  "author": {
+    "name": "ox-alpha",
+    "email": "ox-alpha@undisclosed.org"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "dynamic-plugin",
+    "approval",
+    "user-questions",
+    "watchdog"
+  ],
+  "files": [
+    "dynamic",
+    "README.md",
+    "LICENSE"
+  ],
+  "cordisDynamic": {
+    "pluginIdPrefix": "apxwd",
+    "name": "Approval Watchdog (A+B+C)",
+    "purpose": "Immune-to-race global watchdog panel for pending approvals and user questions: host-side authoritative mux subscription, cross-session overlay with direct answering, staleness marking, audit-event fallback, draggable frame.",
+    "code": {
+      "host": "./dynamic/host.body.js",
+      "client": "./dynamic/client.body.js"
+    },
+    "notes": "Each file is a plain-JavaScript FUNCTION BODY whose evaluation returns a Cordis Plugin object ({ inject, apply }). Feed them to cordis_define as code.host / code.client."
+  }
+}
